@@ -1,84 +1,68 @@
 {
-  "scannedAt": "2026-11-27T21:17:17.549Z",
+  "scannedAt": "2026-11-28T20:03:14.572Z",
   "source": "Steam featured New Releases list",
   "games": [
     {
-      "id": 5577430,
-      "name": "Bedtime Survivors",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577430/d76f1a0259b7bc8a57848d1f0ee8caa3fda8345f/header.jpg?t=1795808162",
-      "release": "Nov 27, 2026",
-      "comingSoon": false,
-      "price": "$3.99",
-      "genres": [
-        "Action",
-        "Casual",
-        "Indie"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5552070,
-      "name": "HexStermination",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5552070/866d2f4688c6a51f0422557a5bdeee80ba478631/header.jpg?t=1795806544",
-      "release": "Nov 27, 2026",
-      "comingSoon": false,
-      "price": "$5.99",
-      "genres": [
-        "Indie",
-        "Strategy"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5190390,
-      "name": "Yule Dads",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5190390/56766972a0ac91748e1446e6486694352cab544b/header.jpg?t=1795802423",
-      "release": "Nov 27, 2026",
-      "comingSoon": false,
-      "price": "$5.59",
-      "genres": [
-        "Action",
-        "Casual",
-        "Indie"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5304760,
-      "name": "Scentkeeper: Tidy Up the Perfume Archive!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5304760/c53a95359330b1fc56fffac96403fc535743abf1/header.jpg?t=1795802406",
-      "release": "Nov 27, 2026",
-      "comingSoon": false,
-      "price": "$4.49",
-      "genres": [
-        "Casual",
-        "Indie",
-        "Simulation"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 4606530,
-      "name": "Pushlings",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4606530/c193d14ae81660172379494f80d1463349e945e5/header.jpg?t=1795800644",
-      "release": "Nov 27, 2026",
+      "id": 4417600,
+      "name": "Yarn-Ball!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4417600/00a946c57e39f30249425c0f29a857dadf4c0c82/header.jpg?t=1795890395",
+      "release": "Nov 28, 2026",
       "comingSoon": false,
       "price": "Free",
       "genres": [
         "Action",
-        "Indie",
+        "Adventure",
+        "Casual"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 4552390,
+      "name": "Culinary Conquest",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4552390/4836844c9be92c0bddb8d431d2cfebd9ecae133a/header.jpg?t=1795888493",
+      "release": "Nov 28, 2026",
+      "comingSoon": false,
+      "price": "$1.19",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie"
+      ],
+      "modes": [
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 4918070,
+      "name": "HalfyHalfy",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918070/c3a804b08fd8208c2674f32b3f3f39f320fee342/header.jpg?t=1795872316",
+      "release": "Nov 28, 2026",
+      "comingSoon": false,
+      "price": "$6.99",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5406780,
+      "name": "Ludo Wala 3D & Action",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5406780/733885ca1f501a12081b4c3c9fac776d7c16d26e/header.jpg?t=1795871552",
+      "release": "Nov 28, 2026",
+      "comingSoon": false,
+      "price": "Free",
+      "genres": [
+        "Casual",
+        "Strategy",
         "Free To Play"
       ],
       "modes": [
@@ -87,21 +71,69 @@
       ]
     },
     {
-      "id": 4601360,
-      "name": "Magic Quest Online",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4601360/a7ba83723337df86edb4de06ed2a90cce9c9ccfa/header.jpg?t=1795798186",
-      "release": "Nov 27, 2026",
+      "id": 5596460,
+      "name": "The Old Circle: Ecos da Masmorra",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5596460/2c03f81599344583a205c27c9deffd0676c0d983/header.jpg?t=1795870189",
+      "release": "Nov 28, 2026",
       "comingSoon": false,
-      "price": "Free",
+      "price": "$4.49",
       "genres": [
+        "Action",
         "Adventure",
-        "Indie",
-        "Massively Multiplayer"
+        "Indie"
       ],
       "modes": [
         "Co-op",
-        "PvP",
-        "MMO",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 4733430,
+      "name": "Plucked",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4733430/18153a134c372928cd3a2dbfc70b47af7560c7db/header.jpg?t=1795866556",
+      "release": "Nov 28, 2026",
+      "comingSoon": false,
+      "price": "$5.99",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5568040,
+      "name": "Deep Clean",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5568040/e9e3222e58f9845e6f48d950523eaa9ec5790e1f/header.jpg?t=1795852497",
+      "release": "Nov 27, 2026",
+      "comingSoon": false,
+      "price": "$7.19",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5559520,
+      "name": "Fished Out",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5559520/f93ad80c6afc9fa9987fcc19edb47b7fc7519a0a/header.jpg?t=1795843657",
+      "release": "Nov 27, 2026",
+      "comingSoon": false,
+      "price": "$7.99",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "modes": [
+        "Co-op",
         "Multi-player"
       ]
     }
