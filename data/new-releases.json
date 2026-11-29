@@ -1,80 +1,12 @@
 {
-  "scannedAt": "2026-11-28T20:03:14.572Z",
+  "scannedAt": "2026-11-29T20:31:42.737Z",
   "source": "Steam featured New Releases list",
   "games": [
     {
-      "id": 4417600,
-      "name": "Yarn-Ball!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4417600/00a946c57e39f30249425c0f29a857dadf4c0c82/header.jpg?t=1795890395",
-      "release": "Nov 28, 2026",
-      "comingSoon": false,
-      "price": "Free",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Casual"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 4552390,
-      "name": "Culinary Conquest",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4552390/4836844c9be92c0bddb8d431d2cfebd9ecae133a/header.jpg?t=1795888493",
-      "release": "Nov 28, 2026",
-      "comingSoon": false,
-      "price": "$1.19",
-      "genres": [
-        "Action",
-        "Casual",
-        "Indie"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 4918070,
-      "name": "HalfyHalfy",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4918070/c3a804b08fd8208c2674f32b3f3f39f320fee342/header.jpg?t=1795872316",
-      "release": "Nov 28, 2026",
-      "comingSoon": false,
-      "price": "$6.99",
-      "genres": [
-        "Adventure",
-        "Casual",
-        "Indie"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5406780,
-      "name": "Ludo Wala 3D & Action",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5406780/733885ca1f501a12081b4c3c9fac776d7c16d26e/header.jpg?t=1795871552",
-      "release": "Nov 28, 2026",
-      "comingSoon": false,
-      "price": "Free",
-      "genres": [
-        "Casual",
-        "Strategy",
-        "Free To Play"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5596460,
-      "name": "The Old Circle: Ecos da Masmorra",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5596460/2c03f81599344583a205c27c9deffd0676c0d983/header.jpg?t=1795870189",
-      "release": "Nov 28, 2026",
+      "id": 5298480,
+      "name": "Ignite: The Ritual",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5298480/9347493545b8acb014dbac875dcc896b8601c9b2/header.jpg?t=1795970992",
+      "release": "Nov 29, 2026",
       "comingSoon": false,
       "price": "$4.49",
       "genres": [
@@ -84,49 +16,17 @@
       ],
       "modes": [
         "Co-op",
+        "PvP",
         "Multi-player"
       ]
     },
     {
-      "id": 4733430,
-      "name": "Plucked",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4733430/18153a134c372928cd3a2dbfc70b47af7560c7db/header.jpg?t=1795866556",
-      "release": "Nov 28, 2026",
+      "id": 5370390,
+      "name": "Skyvar Idle",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5370390/9656de2fd1de0713df93c5a022c965cbb56fe43c/header.jpg?t=1795960428",
+      "release": "Nov 29, 2026",
       "comingSoon": false,
-      "price": "$5.99",
-      "genres": [
-        "Action",
-        "Indie"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5568040,
-      "name": "Deep Clean",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5568040/e9e3222e58f9845e6f48d950523eaa9ec5790e1f/header.jpg?t=1795852497",
-      "release": "Nov 27, 2026",
-      "comingSoon": false,
-      "price": "$7.19",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Indie"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5559520,
-      "name": "Fished Out",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5559520/f93ad80c6afc9fa9987fcc19edb47b7fc7519a0a/header.jpg?t=1795843657",
-      "release": "Nov 27, 2026",
-      "comingSoon": false,
-      "price": "$7.99",
+      "price": "$9.99",
       "genres": [
         "Adventure",
         "Casual",
@@ -134,6 +34,76 @@
       ],
       "modes": [
         "Co-op",
+        "MMO",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5502050,
+      "name": "Rail Rush Multiplayer",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5502050/c5de4c0cac6310a2525bc604c70b21f45607b576/header.jpg?t=1795957055",
+      "release": "Nov 29, 2026",
+      "comingSoon": false,
+      "price": "$14.99",
+      "genres": [
+        "Action",
+        "Casual"
+      ],
+      "modes": [
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5569950,
+      "name": "Mine Ore Else",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569950/b8d05d0b6c0c1d592aee1610ccf6b15fa0cf1a29/header.jpg?t=1795948624",
+      "release": "Nov 29, 2026",
+      "comingSoon": false,
+      "price": "$7.99",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie"
+      ],
+      "modes": [
+        "Co-op",
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5577930,
+      "name": "Spooky House Maker",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577930/4f8e9d738a17b932784fcaa9ea4136e3b37a3d71/header.jpg?t=1795948616",
+      "release": "Nov 29, 2026",
+      "comingSoon": false,
+      "price": "$5.94",
+      "genres": [
+        "Indie",
+        "Simulation"
+      ],
+      "modes": [
+        "Co-op",
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5086460,
+      "name": "PeeVPee",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5086460/5cf13f8ef535f54851fa4ebfd4d5c9ac905e3ec6/header.jpg?t=1795931656",
+      "release": "Nov 28, 2026",
+      "comingSoon": false,
+      "price": "$5.59",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie"
+      ],
+      "modes": [
+        "Co-op",
+        "PvP",
         "Multi-player"
       ]
     }
