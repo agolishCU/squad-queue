@@ -1,53 +1,17 @@
 {
-  "scannedAt": "2026-11-29T20:31:42.737Z",
+  "scannedAt": "2026-12-01T02:04:21.007Z",
   "source": "Steam featured New Releases list",
   "games": [
     {
-      "id": 5298480,
-      "name": "Ignite: The Ritual",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5298480/9347493545b8acb014dbac875dcc896b8601c9b2/header.jpg?t=1795970992",
-      "release": "Nov 29, 2026",
-      "comingSoon": false,
-      "price": "$4.49",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Indie"
-      ],
-      "modes": [
-        "Co-op",
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5370390,
-      "name": "Skyvar Idle",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5370390/9656de2fd1de0713df93c5a022c965cbb56fe43c/header.jpg?t=1795960428",
-      "release": "Nov 29, 2026",
+      "id": 4161340,
+      "name": "Battle Hanafuda",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4161340/ea5ebbf9f7ef6d82f239e5523294240509f60091/header.jpg?t=1796086702",
+      "release": "Nov 30, 2026",
       "comingSoon": false,
       "price": "$9.99",
       "genres": [
-        "Adventure",
         "Casual",
-        "Indie"
-      ],
-      "modes": [
-        "Co-op",
-        "MMO",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5502050,
-      "name": "Rail Rush Multiplayer",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5502050/c5de4c0cac6310a2525bc604c70b21f45607b576/header.jpg?t=1795957055",
-      "release": "Nov 29, 2026",
-      "comingSoon": false,
-      "price": "$14.99",
-      "genres": [
-        "Action",
-        "Casual"
+        "Strategy"
       ],
       "modes": [
         "PvP",
@@ -55,16 +19,47 @@
       ]
     },
     {
-      "id": 5569950,
-      "name": "Mine Ore Else",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5569950/b8d05d0b6c0c1d592aee1610ccf6b15fa0cf1a29/header.jpg?t=1795948624",
-      "release": "Nov 29, 2026",
+      "id": 5444230,
+      "name": "Sealed Within",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5444230/1fba7c8660a9174e5a5501e92dad2ec1115f60e7/header.jpg?t=1796086514",
+      "release": "Nov 30, 2026",
       "comingSoon": false,
-      "price": "$7.99",
+      "price": "Free",
       "genres": [
-        "Action",
-        "Casual",
-        "Indie"
+        "Indie",
+        "Free To Play"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5329550,
+      "name": "Restore the Luminous",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5329550/ef1ce5828d5a59402f089abdee4eb6a6265e9d1f/header.jpg?t=1796084393",
+      "release": "Nov 30, 2026",
+      "comingSoon": false,
+      "price": "Free",
+      "genres": [
+        "Indie",
+        "Strategy",
+        "Free To Play"
+      ],
+      "modes": [
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5316320,
+      "name": "Carpet Combat",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5316320/d1feae89223743b504fe33081be8c9ed3d1547d1/header.jpg?t=1796080558",
+      "release": "Nov 30, 2026",
+      "comingSoon": false,
+      "price": "Free",
+      "genres": [
+        "Free To Play"
       ],
       "modes": [
         "Co-op",
@@ -73,36 +68,101 @@
       ]
     },
     {
-      "id": 5577930,
-      "name": "Spooky House Maker",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577930/4f8e9d738a17b932784fcaa9ea4136e3b37a3d71/header.jpg?t=1795948616",
-      "release": "Nov 29, 2026",
+      "id": 5053550,
+      "name": "CCR - Cosmic Card Realm",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5053550/90da8bd22f539a41741f8f09573e8652e8eca23b/header.jpg?t=1796079626",
+      "release": "Nov 30, 2026",
       "comingSoon": false,
-      "price": "$5.94",
+      "price": "Free",
       "genres": [
+        "Casual",
         "Indie",
         "Simulation"
       ],
       "modes": [
         "Co-op",
-        "PvP",
         "Multi-player"
       ]
     },
     {
-      "id": 5086460,
-      "name": "PeeVPee",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5086460/5cf13f8ef535f54851fa4ebfd4d5c9ac905e3ec6/header.jpg?t=1795931656",
-      "release": "Nov 28, 2026",
+      "id": 5077520,
+      "name": "The Turbo Crown",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5077520/b53ee4485f64a4f026847d6ea19746da86ea7535/header.jpg?t=1796075526",
+      "release": "Nov 30, 2026",
       "comingSoon": false,
-      "price": "$5.59",
+      "price": "Free",
       "genres": [
         "Action",
         "Casual",
         "Indie"
       ],
       "modes": [
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 4768470,
+      "name": "Witch’s Tidy-Up",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4768470/cdc653e7faf12639bc59363093cd1d52361cc67d/header.jpg?t=1796072461",
+      "release": "Nov 30, 2026",
+      "comingSoon": false,
+      "price": "$3.39",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "modes": [
         "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5088590,
+      "name": "Armory Chaos: Tidy Up",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5088590/6916208e5f028c7019894642e902f2301e461956/header.jpg?t=1796072420",
+      "release": "Nov 30, 2026",
+      "comingSoon": false,
+      "price": "$2.69",
+      "genres": [
+        "Casual",
+        "Simulation"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5578470,
+      "name": "Nothing's Missing",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5578470/1f4124feb5729834317180bd81048855489f3193/header.jpg?t=1796072336",
+      "release": "Nov 30, 2026",
+      "comingSoon": false,
+      "price": "$2.99",
+      "genres": [
+        "Casual"
+      ],
+      "modes": [
+        "Co-op",
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 2853880,
+      "name": "The Lords' Game",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2853880/c61eabc80e8c27dd7a7ed8e6b3050e44dd849d25/header.jpg?t=1796068673",
+      "release": "Nov 30, 2026",
+      "comingSoon": false,
+      "price": "$5.99",
+      "genres": [
+        "Casual",
+        "Indie",
+        "RPG"
+      ],
+      "modes": [
         "PvP",
         "Multi-player"
       ]
