@@ -1,18 +1,18 @@
 {
-  "scannedAt": "2026-12-02T10:54:28.120Z",
+  "scannedAt": "2026-12-03T15:04:20.686Z",
   "source": "Steam featured New Releases list",
   "games": [
     {
-      "id": 5429360,
-      "name": "Wickwoven",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5429360/ccadd5e3020e751badc89bac52169e7d94f477d7/header.jpg?t=1796205111",
-      "release": "Dec 2, 2026",
+      "id": 4794430,
+      "name": "Are We Core Yet?",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4794430/31c62b9bf84d3be4561057e0a870258c2421de6a/header.jpg?t=1796306943",
+      "release": "Dec 3, 2026",
       "comingSoon": false,
-      "price": "$9.99",
+      "price": "$6.39",
       "genres": [
-        "Indie",
-        "RPG",
-        "Strategy"
+        "Action",
+        "Adventure",
+        "Indie"
       ],
       "modes": [
         "Co-op",
@@ -20,15 +20,116 @@
       ]
     },
     {
-      "id": 4595980,
-      "name": "Ship or Burn! Coop express",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4595980/b40fee804697845c0f7e4662f38a9b91eb6504f3/header.jpg?t=1796191166",
-      "release": "Dec 1, 2026",
+      "id": 5076560,
+      "name": "Sex Drive Isekai",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076560/a88aca2b256e95bfabd0e96e621b0781c135a700/header.jpg?t=1796303008",
+      "release": "Dec 3, 2026",
       "comingSoon": false,
-      "price": "$8.99",
+      "price": "Free",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Massively Multiplayer"
+      ],
+      "modes": [
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5375250,
+      "name": "徹底清掃",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375250/cbd864d42023f95947feb50f76d9ca43269c6db1/header.jpg?t=1796301879",
+      "release": "Dec 3, 2026",
+      "comingSoon": false,
+      "price": "$11.99",
+      "genres": [
+        "Casual",
+        "Indie"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5468090,
+      "name": "ManaPop!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5468090/8cd3c7ec666a9800b3a00c0344dcfad6951a78e0/header.jpg?t=1796299220",
+      "release": "Dec 3, 2026",
+      "comingSoon": false,
+      "price": "$5.94",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "modes": [
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 4936460,
+      "name": "Mossvale: Pixel MMORPG",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4936460/26dc994bda56f8d09f99fde5590c97f27dd538c2/header.jpg?t=1796297116",
+      "release": "Dec 3, 2026",
+      "comingSoon": false,
+      "price": "Free",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "RPG"
+      ],
+      "modes": [
+        "Co-op",
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 4955120,
+      "name": "Hexa-Gone",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955120/57afbcceb13019bfffd64665824e5107287909cb/header.jpg?t=1796295610",
+      "release": "Dec 3, 2026",
+      "comingSoon": false,
+      "price": "$6.00",
       "genres": [
         "Action",
-        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "modes": [
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 4004820,
+      "name": "FreeStyle Football 2",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4004820/0e131f5e9ca2918c342e8c8679341fee49b1b75e/header.jpg?t=1796295374",
+      "release": "Dec 3, 2026",
+      "comingSoon": false,
+      "price": "$29.99",
+      "genres": [
+        "Action",
+        "Massively Multiplayer",
+        "Sports"
+      ],
+      "modes": [
+        "Co-op",
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5373010,
+      "name": "Liminal Space But You Have to Kabaddi",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373010/cec688842a761c0d980c8e4589ef16a2e40af638/header.jpg?t=1796291973",
+      "release": "Dec 3, 2026",
+      "comingSoon": false,
+      "price": "$4.79",
+      "genres": [
         "Casual"
       ],
       "modes": [
@@ -37,70 +138,17 @@
       ]
     },
     {
-      "id": 5104790,
-      "name": "Augment Mahjong",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5104790/bafe0589f45de324cf13e14bdba91c79bdec5d4b/header.jpg?t=1796189683",
-      "release": "Dec 1, 2026",
+      "id": 5615130,
+      "name": "SumeruRunes",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615130/cb6f0a9c66219a179491c06b39d00323d50df8d9/header.jpg?t=1796290905",
+      "release": "Dec 3, 2026",
       "comingSoon": false,
-      "price": "$6.79",
+      "price": "$1.69",
       "genres": [
-        "Casual",
-        "Indie",
         "Strategy"
       ],
       "modes": [
         "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5207980,
-      "name": "OUTLIER",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207980/c50ef37cc1e9a35b026f4e7f659ef20cf8a6cd1b/header.jpg?t=1796180338",
-      "release": "Dec 1, 2026",
-      "comingSoon": false,
-      "price": "$4.95",
-      "genres": [
-        "Action",
-        "Casual",
-        "Indie"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5537360,
-      "name": "Gridiron Foundry Pro Football Manager",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5537360/c1cc7b647a664a2e658d7ba48f4a917653bc1e38/header.jpg?t=1796173682",
-      "release": "Dec 1, 2026",
-      "comingSoon": false,
-      "price": "$7.49",
-      "genres": [
-        "Indie",
-        "Simulation",
-        "Sports"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5331770,
-      "name": "Bot Jump",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5331770/c42f0a8385944065738ff8fdca79cc1f5ceaffb9/header.jpg?t=1796173330",
-      "release": "Dec 1, 2026",
-      "comingSoon": false,
-      "price": "$3.19",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Indie"
-      ],
-      "modes": [
-        "Co-op",
         "Multi-player"
       ]
     }
