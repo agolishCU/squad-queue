@@ -1,14 +1,30 @@
 {
-  "scannedAt": "2026-12-03T15:04:20.686Z",
+  "scannedAt": "2026-12-04T20:51:01.412Z",
   "source": "Steam featured New Releases list",
   "games": [
     {
-      "id": 4794430,
-      "name": "Are We Core Yet?",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4794430/31c62b9bf84d3be4561057e0a870258c2421de6a/header.jpg?t=1796306943",
-      "release": "Dec 3, 2026",
+      "id": 5623210,
+      "name": "Last Latch",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5623210/f6bae4c8d696e91ec505445874a5d7a4167e1ba7/header.jpg?t=1796414874",
+      "release": "Dec 4, 2026",
       "comingSoon": false,
-      "price": "$6.39",
+      "price": "$14.69",
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 2212680,
+      "name": "Evil Of Fate",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2212680/a4ec8b83fb5f63b79dfa16f2d393e1dd3d25d5e4/header.jpg?t=1796410901",
+      "release": "Dec 4, 2026",
+      "comingSoon": false,
+      "price": "$5.59",
       "genres": [
         "Action",
         "Adventure",
@@ -20,15 +36,48 @@
       ]
     },
     {
-      "id": 5076560,
-      "name": "Sex Drive Isekai",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5076560/a88aca2b256e95bfabd0e96e621b0781c135a700/header.jpg?t=1796303008",
-      "release": "Dec 3, 2026",
+      "id": 5620620,
+      "name": "Snoozin' Santa: Gift Heist",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5620620/46ae65890b2cd099af66d814309188623e8b0ae3/header.jpg?t=1796410827",
+      "release": "Dec 4, 2026",
       "comingSoon": false,
       "price": "Free",
       "genres": [
-        "Adventure",
+        "Action",
         "Casual",
+        "Indie"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5213840,
+      "name": "MEMOLOGY: THE 2000's",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5213840/def7047ce45cd269365d7bee2ba395c650f7e5b7/header.jpg?t=1796408405",
+      "release": "Dec 4, 2026",
+      "comingSoon": false,
+      "price": "$1.79",
+      "genres": [
+        "Casual",
+        "Indie"
+      ],
+      "modes": [
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5096020,
+      "name": "LYSSA: Goddess of Rage",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5096020/e1b6420733dd2c6c3078db1cd5fd75c7839ca157/header_alt_assets_1.jpg?t=1796408915",
+      "release": "Dec 4, 2026",
+      "comingSoon": false,
+      "price": "Free",
+      "genres": [
+        "Action",
+        "Adventure",
         "Massively Multiplayer"
       ],
       "modes": [
@@ -37,15 +86,15 @@
       ]
     },
     {
-      "id": 5375250,
-      "name": "徹底清掃",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5375250/cbd864d42023f95947feb50f76d9ca43269c6db1/header.jpg?t=1796301879",
-      "release": "Dec 3, 2026",
+      "id": 5306780,
+      "name": "Too Many Capybaras: Sort Together",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5306780/29166897319f058c7defc93fd1f1059712dc0e6c/header.jpg?t=1796407407",
+      "release": "Dec 4, 2026",
       "comingSoon": false,
-      "price": "$11.99",
+      "price": "$3.74",
       "genres": [
         "Casual",
-        "Indie"
+        "Simulation"
       ],
       "modes": [
         "Co-op",
@@ -53,67 +102,14 @@
       ]
     },
     {
-      "id": 5468090,
-      "name": "ManaPop!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5468090/8cd3c7ec666a9800b3a00c0344dcfad6951a78e0/header.jpg?t=1796299220",
-      "release": "Dec 3, 2026",
+      "id": 4944890,
+      "name": "Foosball Champs",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4944890/8f61b033d1f47dae4cea4c3586306e23c31acf7f/header.jpg?t=1796407284",
+      "release": "Dec 4, 2026",
       "comingSoon": false,
-      "price": "$5.94",
+      "price": "$13.49",
       "genres": [
-        "Casual",
-        "Indie",
-        "Strategy"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 4936460,
-      "name": "Mossvale: Pixel MMORPG",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4936460/26dc994bda56f8d09f99fde5590c97f27dd538c2/header.jpg?t=1796297116",
-      "release": "Dec 3, 2026",
-      "comingSoon": false,
-      "price": "Free",
-      "genres": [
-        "Adventure",
-        "Indie",
-        "RPG"
-      ],
-      "modes": [
-        "Co-op",
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 4955120,
-      "name": "Hexa-Gone",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955120/57afbcceb13019bfffd64665824e5107287909cb/header.jpg?t=1796295610",
-      "release": "Dec 3, 2026",
-      "comingSoon": false,
-      "price": "$6.00",
-      "genres": [
-        "Action",
-        "Casual",
-        "Indie"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 4004820,
-      "name": "FreeStyle Football 2",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4004820/0e131f5e9ca2918c342e8c8679341fee49b1b75e/header.jpg?t=1796295374",
-      "release": "Dec 3, 2026",
-      "comingSoon": false,
-      "price": "$29.99",
-      "genres": [
-        "Action",
-        "Massively Multiplayer",
+        "Simulation",
         "Sports"
       ],
       "modes": [
@@ -123,14 +119,16 @@
       ]
     },
     {
-      "id": 5373010,
-      "name": "Liminal Space But You Have to Kabaddi",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5373010/cec688842a761c0d980c8e4589ef16a2e40af638/header.jpg?t=1796291973",
-      "release": "Dec 3, 2026",
+      "id": 3935200,
+      "name": "North Pole Workshop",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3935200/876de6a87c59ee7619d7e5b090be795a5228fd93/header.jpg?t=1796410555",
+      "release": "Dec 4, 2026",
       "comingSoon": false,
-      "price": "$4.79",
+      "price": "$5.59",
       "genres": [
-        "Casual"
+        "Action",
+        "Casual",
+        "Simulation"
       ],
       "modes": [
         "Co-op",
@@ -138,16 +136,85 @@
       ]
     },
     {
-      "id": 5615130,
-      "name": "SumeruRunes",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5615130/cb6f0a9c66219a179491c06b39d00323d50df8d9/header.jpg?t=1796290905",
-      "release": "Dec 3, 2026",
+      "id": 5051250,
+      "name": "Sneak & Snitch",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5051250/3b83ae842429c47002c822ce2385b6f5abab8628/header.jpg?t=1796417096",
+      "release": "Dec 4, 2026",
       "comingSoon": false,
-      "price": "$1.69",
+      "price": "$3.99",
       "genres": [
+        "Action",
+        "Casual",
+        "Indie"
+      ],
+      "modes": [
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5467360,
+      "name": "University Architect",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467360/1b407f6595b0e9ebd90da3f202ca6eccce309976/header.jpg?t=1796409019",
+      "release": "Dec 4, 2026",
+      "comingSoon": false,
+      "price": "$17.99",
+      "genres": [
+        "Simulation",
         "Strategy"
       ],
       "modes": [
+        "Co-op",
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5505560,
+      "name": "Shine in Shadows",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5505560/7c015f92b096da687ef224297d4154dd88f46150/header.jpg?t=1796407219",
+      "release": "Dec 4, 2026",
+      "comingSoon": false,
+      "price": "$3.99",
+      "genres": [
+        "Action"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 4408560,
+      "name": "Split Happens",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4408560/6b14b36724730821c678da849f41c30f16342a15/header.jpg?t=1796407218",
+      "release": "Dec 4, 2026",
+      "comingSoon": false,
+      "price": "$7.65",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 3788110,
+      "name": "DungeonBox",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3788110/058085a00bdcd2ab4bc9ccda5ca880d086dae2f4/header.jpg?t=1796411249",
+      "release": "Dec 4, 2026",
+      "comingSoon": false,
+      "price": "$22.49",
+      "genres": [
+        "Casual",
+        "Indie",
+        "RPG"
+      ],
+      "modes": [
+        "Co-op",
         "PvP",
         "Multi-player"
       ]
