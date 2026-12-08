@@ -1,32 +1,34 @@
 {
-  "scannedAt": "2026-12-08T01:59:57.586Z",
+  "scannedAt": "2026-12-08T23:33:35.397Z",
   "source": "Steam featured New Releases list",
   "games": [
     {
-      "id": 4398250,
-      "name": "Antiutopia",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4398250/e0310cf2b6a9d391f84b3e8af62f008d7034201f/header.jpg?t=1796692898",
-      "release": "Dec 7, 2026",
+      "id": 4822910,
+      "name": "H.I.V.E. UNIT",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4822910/c292790b2892f3a7319ebb3b2420e21bb9309f72/header.jpg?t=1796767667",
+      "release": "Dec 8, 2026",
       "comingSoon": false,
-      "price": "$5.99",
+      "price": "$7.19",
       "genres": [
-        "Action"
+        "Action",
+        "Indie"
       ],
       "modes": [
-        "PvP",
+        "Co-op",
         "Multi-player"
       ]
     },
     {
-      "id": 3734220,
-      "name": "Guns of Eschaton",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d1506ed1c83ae8b6df13c5ea86f68f6a5ec04b2f/header.jpg?t=1796687988",
-      "release": "Dec 7, 2026",
+      "id": 5525950,
+      "name": "EYESIGHT",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5525950/66e5d81028ff9984da1a87d701603ccf16cc6c34/header.jpg?t=1796767204",
+      "release": "Dec 8, 2026",
       "comingSoon": false,
-      "price": "$44.99",
+      "price": "$7.19",
       "genres": [
         "Action",
-        "RPG"
+        "Casual",
+        "Indie"
       ],
       "modes": [
         "Co-op",
@@ -35,46 +37,29 @@
       ]
     },
     {
-      "id": 5514200,
-      "name": "Newborn",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5514200/82fdaa93a6304ece1c5135d05ce19a7617ef4502/header.jpg?t=1796684607",
-      "release": "Dec 7, 2026",
+      "id": 3426640,
+      "name": "Snake Ultimate",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3426640/24c82b445243a93cb1f323fcfdd6b519954e2db3/header.jpg?t=1796761822",
+      "release": "Dec 8, 2026",
       "comingSoon": false,
       "price": "Free",
       "genres": [
-        "Massively Multiplayer",
-        "RPG",
+        "Adventure",
+        "Casual",
         "Free To Play"
       ],
       "modes": [
         "PvP",
-        "MMO",
         "Multi-player"
       ]
     },
     {
-      "id": 5419920,
-      "name": "Pyreroad",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5419920/ecbeed91efb1b9e1ac0799c6c1831050482a120b/header.jpg?t=1796680747",
-      "release": "Dec 7, 2026",
+      "id": 4887270,
+      "name": "When Pigs Fly",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4887270/41abea8d052551d19b653ea548f6bc41f8617d9c/header.jpg?t=1796760057",
+      "release": "Dec 8, 2026",
       "comingSoon": false,
-      "price": "$8.49",
-      "genres": [
-        "Indie",
-        "Strategy"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 4676120,
-      "name": "Vestalborne",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4676120/d1a04c4a69971b371db66d4321415507ec619925/header.jpg?t=1796674001",
-      "release": "Dec 7, 2026",
-      "comingSoon": false,
-      "price": "$8.99",
+      "price": "$6.29",
       "genres": [
         "Action",
         "Adventure",
@@ -82,21 +67,20 @@
       ],
       "modes": [
         "Co-op",
-        "PvP",
         "Multi-player"
       ]
     },
     {
-      "id": 5562550,
-      "name": "Barnhold Acrelords",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5562550/b61724430f512259af64ebed7f2d803683a06cef/header.jpg?t=1796670165",
-      "release": "Dec 7, 2026",
+      "id": 5586130,
+      "name": "Sluismaker",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586130/6cb83145879e89385583b6f13de96a6104140059/header.jpg?t=1796755305",
+      "release": "Dec 8, 2026",
       "comingSoon": false,
-      "price": "Free",
+      "price": "$2.99",
       "genres": [
         "Action",
-        "Casual",
-        "Indie"
+        "Indie",
+        "Simulation"
       ],
       "modes": [
         "Co-op",
@@ -105,16 +89,49 @@
       ]
     },
     {
-      "id": 5595120,
-      "name": "Dig Up",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595120/5b0ebb7d5097ed32d5f6f3f762931e8f5286b260/header.jpg?t=1796690304",
-      "release": "Dec 7, 2026",
+      "id": 4799050,
+      "name": "Slop Slop",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799050/c4f639d00abd3577ffc3db0c83bfea3fba152fb8/header.jpg?t=1796753041",
+      "release": "Dec 8, 2026",
       "comingSoon": false,
-      "price": "$2.69",
+      "price": "Free",
       "genres": [
-        "Casual",
+        "Action",
+        "Free To Play"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 4874970,
+      "name": "Deck Forge",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874970/73ccf1b412ba3e8272372d8e1233b140dda26f4b/header.jpg?t=1796752864",
+      "release": "Dec 8, 2026",
+      "comingSoon": false,
+      "price": "$6.99",
+      "genres": [
         "Indie",
-        "Simulation"
+        "RPG",
+        "Strategy"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5557830,
+      "name": "Crude Intention",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557830/9ab3df5d261bc21f6ef8ee15347a097d066546da/header.jpg?t=1796752822",
+      "release": "Dec 8, 2026",
+      "comingSoon": false,
+      "price": "$4.99",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
       ],
       "modes": [
         "Co-op",
