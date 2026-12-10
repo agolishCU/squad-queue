@@ -1,17 +1,37 @@
 {
-  "scannedAt": "2026-12-08T23:33:35.397Z",
+  "scannedAt": "2026-12-10T03:01:41.357Z",
   "source": "Steam featured New Releases list",
   "games": [
     {
-      "id": 4822910,
-      "name": "H.I.V.E. UNIT",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4822910/c292790b2892f3a7319ebb3b2420e21bb9309f72/header.jpg?t=1796767667",
-      "release": "Dec 8, 2026",
-      "comingSoon": false,
-      "price": "$7.19",
+      "id": 5144040,
+      "name": "露娜2：拾光之约",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5144040/ab206e1a6ed67a3846a9c1c8e3b732ceb4666e1c/header.jpg?t=1796868023",
+      "release": "Coming soon",
+      "comingSoon": true,
+      "price": "Free",
       "genres": [
         "Action",
-        "Indie"
+        "Adventure",
+        "Massively Multiplayer"
+      ],
+      "modes": [
+        "Co-op",
+        "PvP",
+        "MMO",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 4247170,
+      "name": "We Need More Nails",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4247170/762dfa9afcc9dcd3945b85247644dc7e6848dc1d/header.jpg?t=1796861767",
+      "release": "Dec 9, 2026",
+      "comingSoon": false,
+      "price": "$3.99",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual"
       ],
       "modes": [
         "Co-op",
@@ -19,14 +39,13 @@
       ]
     },
     {
-      "id": 5525950,
-      "name": "EYESIGHT",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5525950/66e5d81028ff9984da1a87d701603ccf16cc6c34/header.jpg?t=1796767204",
-      "release": "Dec 8, 2026",
+      "id": 4999030,
+      "name": "Drawnsters",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4999030/3c603d3cd091298dca574624a3da82a8cb945cc5/header.jpg?t=1796859213",
+      "release": "Dec 9, 2026",
       "comingSoon": false,
-      "price": "$7.19",
+      "price": "$8.00",
       "genres": [
-        "Action",
         "Casual",
         "Indie"
       ],
@@ -37,32 +56,15 @@
       ]
     },
     {
-      "id": 3426640,
-      "name": "Snake Ultimate",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3426640/24c82b445243a93cb1f323fcfdd6b519954e2db3/header.jpg?t=1796761822",
-      "release": "Dec 8, 2026",
+      "id": 3131260,
+      "name": "Whimpact!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3131260/02c278d95b6b1e8f4913278a9ace3cd3ae561cb0/header.jpg?t=1796858617",
+      "release": "Dec 9, 2026",
       "comingSoon": false,
-      "price": "Free",
+      "price": "$14.99",
       "genres": [
-        "Adventure",
+        "Action",
         "Casual",
-        "Free To Play"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 4887270,
-      "name": "When Pigs Fly",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4887270/41abea8d052551d19b653ea548f6bc41f8617d9c/header.jpg?t=1796760057",
-      "release": "Dec 8, 2026",
-      "comingSoon": false,
-      "price": "$6.29",
-      "genres": [
-        "Action",
-        "Adventure",
         "Indie"
       ],
       "modes": [
@@ -71,70 +73,35 @@
       ]
     },
     {
-      "id": 5586130,
-      "name": "Sluismaker",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5586130/6cb83145879e89385583b6f13de96a6104140059/header.jpg?t=1796755305",
-      "release": "Dec 8, 2026",
+      "id": 5209580,
+      "name": "Raftcraft",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5209580/3a2b5ec116c9ff173411084c1fcaf637c3ff1c5e/header.jpg?t=1796858521",
+      "release": "Dec 9, 2026",
       "comingSoon": false,
-      "price": "$2.99",
+      "price": "$4.49",
       "genres": [
-        "Action",
-        "Indie",
-        "Simulation"
-      ],
-      "modes": [
-        "Co-op",
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 4799050,
-      "name": "Slop Slop",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4799050/c4f639d00abd3577ffc3db0c83bfea3fba152fb8/header.jpg?t=1796753041",
-      "release": "Dec 8, 2026",
-      "comingSoon": false,
-      "price": "Free",
-      "genres": [
-        "Action",
-        "Free To Play"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 4874970,
-      "name": "Deck Forge",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4874970/73ccf1b412ba3e8272372d8e1233b140dda26f4b/header.jpg?t=1796752864",
-      "release": "Dec 8, 2026",
-      "comingSoon": false,
-      "price": "$6.99",
-      "genres": [
-        "Indie",
-        "RPG",
-        "Strategy"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5557830,
-      "name": "Crude Intention",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5557830/9ab3df5d261bc21f6ef8ee15347a097d066546da/header.jpg?t=1796752822",
-      "release": "Dec 8, 2026",
-      "comingSoon": false,
-      "price": "$4.99",
-      "genres": [
-        "Action",
         "Adventure",
-        "Indie"
+        "Casual"
       ],
       "modes": [
         "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5495940,
+      "name": "White Line North: Dog Sled Racing",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5495940/5adade215a1cb33bd8be4aecfa248ed60645bc1f/header.jpg?t=1796855502",
+      "release": "Dec 9, 2026",
+      "comingSoon": false,
+      "price": "$8.99",
+      "genres": [
+        "Casual",
+        "Racing",
+        "Sports"
+      ],
+      "modes": [
+        "PvP",
         "Multi-player"
       ]
     }
