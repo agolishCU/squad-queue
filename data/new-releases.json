@@ -1,14 +1,82 @@
 {
-  "scannedAt": "2026-12-11T05:53:03.852Z",
+  "scannedAt": "2026-12-12T05:52:34.789Z",
   "source": "Steam featured New Releases list",
   "games": [
     {
-      "id": 5538160,
-      "name": "Word War",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5538160/f23d3c5b8e747611fe2341b05694019d6b0cc51f/header.jpg?t=1796959325",
-      "release": "Dec 10, 2026",
+      "id": 5266510,
+      "name": "Fishpals",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5266510/da254da0b08dfdf95d7d9e9839bbb375c324dc87/header.jpg?t=1797050200",
+      "release": "Dec 11, 2026",
       "comingSoon": false,
-      "price": "$3.59",
+      "price": "Free",
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie"
+      ],
+      "modes": [
+        "Co-op",
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5361240,
+      "name": "SMASH EDEN",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5361240/ac22da31c23bad92226a666bf9f6c6f7994ea12a/header.jpg?t=1797042344",
+      "release": "Dec 11, 2026",
+      "comingSoon": false,
+      "price": "$2.99",
+      "genres": [
+        "Action",
+        "Indie",
+        "Sports"
+      ],
+      "modes": [
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5467120,
+      "name": "GEARSMITH",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467120/6a3f567bef3a68323140ec3882428492e83c03d8/header.jpg?t=1797040274",
+      "release": "Dec 11, 2026",
+      "comingSoon": false,
+      "price": "$6.02",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 4573500,
+      "name": "Arms Race",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4573500/9f0812eacd179e68c5e481f2bb992c406659da6b/header.jpg?t=1797029187",
+      "release": "Dec 11, 2026",
+      "comingSoon": false,
+      "price": "$8.99",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5283600,
+      "name": "Cheat The Chess",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5283600/3e51ed07f3e5f45369dec6cb13cb430daa49f70e/header.jpg?t=1797026004",
+      "release": "Dec 11, 2026",
+      "comingSoon": false,
+      "price": "$4.99",
       "genres": [
         "Casual",
         "Indie",
@@ -16,180 +84,6 @@
       ],
       "modes": [
         "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 2023310,
-      "name": "Unbelievaboom!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2023310/e01472b0ac2b2a267b34783874c56b93c4f2cd28/header.jpg?t=1796958126",
-      "release": "Dec 10, 2026",
-      "comingSoon": false,
-      "price": "Free",
-      "genres": [
-        "Action",
-        "Casual",
-        "Indie"
-      ],
-      "modes": [
-        "Co-op",
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5391090,
-      "name": "大赢家",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5391090/9035611a0b8e34a6f1ce0d4e011e440d330878ba/header.jpg?t=1796957719",
-      "release": "Dec 10, 2026",
-      "comingSoon": false,
-      "price": "$4.79",
-      "genres": [
-        "Casual",
-        "Indie"
-      ],
-      "modes": [
-        "Co-op",
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 4980420,
-      "name": "It's All Ogre",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4980420/4db2838b9815363161524e8923b99ee8ccb74186/header.jpg?t=1796957082",
-      "release": "Dec 10, 2026",
-      "comingSoon": false,
-      "price": "$7.19",
-      "genres": [
-        "Action",
-        "Casual",
-        "Simulation"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 4833750,
-      "name": "仙途有约",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4833750/cb4fa265545fcc93d89f474a2c43ddccda5b45be/header.jpg?t=1796954493",
-      "release": "Dec 10, 2026",
-      "comingSoon": false,
-      "price": "Free",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Casual"
-      ],
-      "modes": [
-        "Co-op",
-        "PvP",
-        "MMO",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 4427620,
-      "name": "Tilelings!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4427620/ad4f21a1294670ac6bb07c160583bcd0f4e2e55a/header.jpg?t=1796950822",
-      "release": "Dec 10, 2026",
-      "comingSoon": false,
-      "price": "$4.24",
-      "genres": [
-        "Action",
-        "Casual",
-        "Indie"
-      ],
-      "modes": [
-        "Co-op",
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5127840,
-      "name": "Replay Rumble",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5127840/1379dd69e002cf907be60202bd2fce28ddb547e9/header.jpg?t=1796950024",
-      "release": "Dec 10, 2026",
-      "comingSoon": false,
-      "price": "$7.99",
-      "genres": [
-        "Action",
-        "Indie"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 4932310,
-      "name": "SUSPECIES",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4932310/1f5dae5343d6a491b11b3ad3ce21378b8a017846/header.jpg?t=1796949082",
-      "release": "Dec 10, 2026",
-      "comingSoon": false,
-      "price": "$5.94",
-      "genres": [
-        "Action",
-        "Casual",
-        "Indie"
-      ],
-      "modes": [
-        "Co-op",
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5580080,
-      "name": "Void Drive",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5580080/4f2bd944801c2cc9f67ae1ac6ecab3f77c4fd1e4/header.jpg?t=1796948452",
-      "release": "Dec 10, 2026",
-      "comingSoon": false,
-      "price": "$5.72",
-      "genres": [
-        "Action",
-        "Casual",
-        "Indie"
-      ],
-      "modes": [
-        "Co-op",
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 3771980,
-      "name": "Androfoco",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3771980/f64dd40ca2d42d3033a836e1a08cd6022136a8df/header.jpg?t=1796945977",
-      "release": "Dec 10, 2026",
-      "comingSoon": false,
-      "price": "$9.89",
-      "genres": [
-        "Action",
-        "Indie"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5532860,
-      "name": "Sortman",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5532860/9b5c6f37ac047e8eadb3c6dd731e1ccc76a64b54/header.jpg?t=1796944610",
-      "release": "Dec 10, 2026",
-      "comingSoon": false,
-      "price": "$10.39",
-      "genres": [
-        "Casual",
-        "Indie",
-        "Simulation"
-      ],
-      "modes": [
-        "Co-op",
         "Multi-player"
       ]
     }
