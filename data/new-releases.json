@@ -1,18 +1,16 @@
 {
-  "scannedAt": "2026-12-13T04:26:46.486Z",
+  "scannedAt": "2026-12-14T03:46:22.239Z",
   "source": "Steam featured New Releases list",
   "games": [
     {
-      "id": 4340180,
-      "name": "Ash of the Covenant",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4340180/dfa2c33f096adf751f6ff5a16c53879540d11d0d/header.jpg?t=1797113472",
-      "release": "Dec 12, 2026",
+      "id": 4999380,
+      "name": "Haunted! But Sorted.",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4999380/66c271b78b81d4b1eb6724b62d076fc6aedb72d5/header.jpg?t=1797216338",
+      "release": "Dec 13, 2026",
       "comingSoon": false,
-      "price": "$15.99",
+      "price": "$13.49",
       "genres": [
-        "Action",
-        "Indie",
-        "RPG"
+        "Simulation"
       ],
       "modes": [
         "Co-op",
@@ -20,12 +18,12 @@
       ]
     },
     {
-      "id": 5493110,
-      "name": "PewPew Live 2",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5493110/6e9727db22a79c9600880d3773c26e6aef6000d1/header.jpg?t=1797100219",
-      "release": "Dec 12, 2026",
+      "id": 5339480,
+      "name": "Terra Machina",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5339480/bed99fc4148653fcbdf815ad07de5e7eba5bf2b3/header.jpg?t=1797189067",
+      "release": "Dec 13, 2026",
       "comingSoon": false,
-      "price": "$4.54",
+      "price": "$4.79",
       "genres": [
         "Action",
         "Indie"
@@ -36,100 +34,87 @@
       ]
     },
     {
-      "id": 4940850,
-      "name": "Kachow Kart Racing",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4940850/1d8f872bc4556fa8db8406be3f3e44c00904e627/header.jpg?t=1797098398",
-      "release": "Dec 12, 2026",
+      "id": 5625200,
+      "name": "Billard Masters Legacy",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625200/fb0fa710941573da37f10b84c92805647638e71f/header.jpg?t=1797187935",
+      "release": "Dec 13, 2026",
       "comingSoon": false,
-      "price": "$4.99",
-      "genres": [
-        "Casual",
-        "Indie",
-        "Racing"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5545430,
-      "name": "Borderfall",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5545430/252f1099999441f996f3d3ba532c8a45d3b5dde6/header.jpg?t=1797097508",
-      "release": "Dec 12, 2026",
-      "comingSoon": false,
-      "price": "$8.49",
-      "genres": [
-        "Simulation",
-        "Strategy"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 4294030,
-      "name": "Tavernia",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4294030/57c18631f484a5bc64d28c180a68c5f7e27e6889/header.jpg?t=1797092242",
-      "release": "Dec 12, 2026",
-      "comingSoon": false,
-      "price": "$4.89",
-      "genres": [
-        "Casual",
-        "Strategy"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5456880,
-      "name": "One Million Shots",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5456880/54d09015ffa7ccda924a3b5cffadd073ec2d493f/header.jpg?t=1797082820",
-      "release": "Dec 12, 2026",
-      "comingSoon": false,
-      "price": "$3.49",
-      "genres": [
-        "Casual"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5113360,
-      "name": "Bookish Buddies: Bookstore Simulator",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5113360/50c7b61b5d3a97de34b7f160bacc8cf8998014e4/header.jpg?t=1797080697",
-      "release": "Dec 12, 2026",
-      "comingSoon": false,
-      "price": "$2.99",
+      "price": "Free",
       "genres": [
         "Casual",
         "Indie",
         "Simulation"
       ],
       "modes": [
-        "Co-op",
+        "PvP",
         "Multi-player"
       ]
     },
     {
-      "id": 4832340,
-      "name": "Batur",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4832340/b2a35da0159dcd437e20dd281322a59b4a9c756f/header.jpg?t=1797073839",
-      "release": "Dec 12, 2026",
+      "id": 4975010,
+      "name": "Chess Pit",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4975010/80db60df76cc0797d13df274520bfdc9121162c0/header.jpg?t=1797183665",
+      "release": "Dec 13, 2026",
       "comingSoon": false,
       "price": "Free",
       "genres": [
         "Action",
+        "Indie",
+        "Strategy"
+      ],
+      "modes": [
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5630320,
+      "name": "Russian Blocks 2026",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5630320/1d0c7c4c8ceac22da6eb66a1c1ac5a80ac9db9c3/header.jpg?t=1797173992",
+      "release": "Dec 13, 2026",
+      "comingSoon": false,
+      "price": "$5.99",
+      "genres": [
+        "Casual",
+        "Racing",
+        "Strategy"
+      ],
+      "modes": [
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 4882620,
+      "name": "InfiniteConflict",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4882620/2a4a90cf9ba56d360a8e1d843ce545c184cc5ac3/header.jpg?t=1797154086",
+      "release": "Dec 13, 2026",
+      "comingSoon": false,
+      "price": "Free",
+      "genres": [
+        "Massively Multiplayer",
         "Strategy",
         "Free To Play"
       ],
       "modes": [
         "PvP",
+        "MMO",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5617830,
+      "name": "你摆我猜",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5617830/dfc5ff72946aa37e37367e7c13a646346421bef4/header.jpg?t=1797176058",
+      "release": "Dec 13, 2026",
+      "comingSoon": false,
+      "price": "$2.00",
+      "genres": [
+        "Casual",
+        "Indie"
+      ],
+      "modes": [
+        "Co-op",
         "Multi-player"
       ]
     }
