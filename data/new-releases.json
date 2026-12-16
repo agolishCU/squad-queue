@@ -1,31 +1,115 @@
 {
-  "scannedAt": "2026-12-16T05:57:01.641Z",
+  "scannedAt": "2026-12-16T21:04:11.066Z",
   "source": "Steam featured New Releases list",
   "games": [
     {
-      "id": 4754300,
-      "name": "SZKELETAL: Estrogen Dracul's Potato Hunger",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4754300/496af91e1720df4bc860f82cf5a866eaf3885e59/header.jpg?t=1797396545",
-      "release": "Dec 15, 2026",
+      "id": 5400270,
+      "name": "Inquisitio",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5400270/9f3118afbfa24c9a72858cbdc5b3ae77a3262ad7/header.jpg?t=1797450819",
+      "release": "Dec 16, 2026",
       "comingSoon": false,
-      "price": "$3.88",
+      "price": "$7.99",
       "genres": [
         "Action",
-        "Indie"
+        "Adventure",
+        "RPG"
       ],
       "modes": [
         "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5590040,
+      "name": "Lily's Little Dart Game",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590040/6f77fc12dfcfd9076f29fc1b3341ea7fe6345bd8/header.jpg?t=1797449367",
+      "release": "Dec 16, 2026",
+      "comingSoon": false,
+      "price": "$3.99",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie"
+      ],
+      "modes": [
         "PvP",
         "Multi-player"
       ]
     },
     {
-      "id": 4873010,
-      "name": "Together in Pieces: Jigsaw Puzzles",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4873010/fbf0e7512c61ca5f78134d1a760d973d31c684e8/header.jpg?t=1797395182",
-      "release": "Dec 15, 2026",
+      "id": 5590000,
+      "name": "Lily's Little Golf Game",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590000/717a1fb987063af97a9e59868a3bc32e5cb6faf8/header.jpg?t=1797449358",
+      "release": "Dec 16, 2026",
       "comingSoon": false,
-      "price": "$5.94",
+      "price": "$3.99",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual"
+      ],
+      "modes": [
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5589760,
+      "name": "Multi Miner Madness",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589760/b57b5bef4c5b53b0e314b9e34635242a01bea9b3/header.jpg?t=1797449350",
+      "release": "Dec 16, 2026",
+      "comingSoon": false,
+      "price": "$3.99",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual"
+      ],
+      "modes": [
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 4017420,
+      "name": "Space Inflation",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017420/38bae9f1d2b59ede892338f9ddb3b4747e5a776c/header.jpg?t=1797449500",
+      "release": "Dec 16, 2026",
+      "comingSoon": false,
+      "price": "$4.99",
+      "genres": [
+        "Casual",
+        "Strategy"
+      ],
+      "modes": [
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5648760,
+      "name": "Rival Squirrels",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5648760/d8e4dde5e10cd46487d32ad49ebaf2754f86bf9d/header.jpg?t=1797447089",
+      "release": "Dec 16, 2026",
+      "comingSoon": false,
+      "price": "$3.59",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "modes": [
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5575920,
+      "name": "One More Pop",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575920/1d3e807e5d78f18203ef20fbae6810e53ac0aee9/header.jpg?t=1797445944",
+      "release": "Dec 16, 2026",
+      "comingSoon": false,
+      "price": "$4.49",
       "genres": [
         "Casual",
         "Indie"
@@ -36,30 +120,28 @@
       ]
     },
     {
-      "id": 5580470,
-      "name": "Touhou Chihaya Battle Festival",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5580470/f9e1b19733dd8765506ffeaed067d9ea5ca7b68c/header.jpg?t=1797398812",
-      "release": "Dec 15, 2026",
+      "id": 5609150,
+      "name": "Earth-ish",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5609150/d66e99bce31e1a04110d464d40b6b68953ae64fb/header.jpg?t=1797444137",
+      "release": "Dec 16, 2026",
       "comingSoon": false,
-      "price": "$6.99",
+      "price": "$7.19",
       "genres": [
-        "Action",
-        "Indie",
-        "RPG"
+        "Casual",
+        "Simulation"
       ],
       "modes": [
         "Co-op",
-        "PvP",
         "Multi-player"
       ]
     },
     {
-      "id": 4720160,
-      "name": "CHIP & THE RED STORM",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4720160/ef858e2fe8bc94760edbf8c056f6b394e5131189/header.jpg?t=1797376798",
-      "release": "Dec 15, 2026",
+      "id": 4458000,
+      "name": "Pull It Together",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4458000/1ed7bfa27182b1e2dfbdb5fa4fa329b51d565df2/header.jpg?t=1797444018",
+      "release": "Dec 16, 2026",
       "comingSoon": false,
-      "price": "$4.99",
+      "price": "$5.59",
       "genres": [
         "Action",
         "Adventure",
@@ -71,32 +153,15 @@
       ]
     },
     {
-      "id": 5546650,
-      "name": "Battles of Helaman",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5546650/e63f17d2fd2a11bdc60753d5566ed50ce8236c66/header.jpg?t=1797392577",
-      "release": "Dec 15, 2026",
+      "id": 5169450,
+      "name": "Hexwell",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169450/36e2198e5b8fb089f0463a3757ada515310b34df/header.jpg?t=1797452612",
+      "release": "Dec 16, 2026",
       "comingSoon": false,
-      "price": "Free",
+      "price": "$6.29",
       "genres": [
-        "Indie",
-        "Strategy",
-        "Free To Play"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 4826100,
-      "name": "Bakery Simulator Online",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4826100/e64916d3df5f691f347ef4d60f930e96c9b08114/header.jpg?t=1797373204",
-      "release": "Dec 15, 2026",
-      "comingSoon": false,
-      "price": "$7.99",
-      "genres": [
-        "Casual",
-        "Simulation"
+        "Action",
+        "Casual"
       ],
       "modes": [
         "Co-op",
@@ -104,12 +169,12 @@
       ]
     },
     {
-      "id": 5317130,
-      "name": "Panic at the Pole",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5317130/2bf98a17d2f9f3f95a63e56c9c0b406917754026/header.jpg?t=1797364811",
-      "release": "Dec 15, 2026",
+      "id": 5589520,
+      "name": "50 Trillion Grains Of Sand",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589520/1ccbf518d8d5b1df15b5103c9ddb54ea6f134756/header.jpg?t=1797443514",
+      "release": "Dec 16, 2026",
       "comingSoon": false,
-      "price": "$5.59",
+      "price": "$5.94",
       "genres": [
         "Casual",
         "Indie",
@@ -121,34 +186,19 @@
       ]
     },
     {
-      "id": 4788370,
-      "name": "TypeSlingers",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4788370/f962ae5e2a9c72224210c79844f591e1130db214/header.jpg?t=1797364737",
-      "release": "Dec 15, 2026",
+      "id": 4134240,
+      "name": "NIGHTFALL SURGE",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4134240/62e12e60ccba3998c3ef08595c8d31b7fabdd2a7/header.jpg?t=1797438847",
+      "release": "Dec 16, 2026",
       "comingSoon": false,
-      "price": "$2.69",
-      "genres": [
-        "Action",
-        "Indie"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 4465520,
-      "name": "Gloom Hunters",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4465520/0fec980eda8d11e97ffbbcf85958927bab3d1945/header.jpg?t=1797362858",
-      "release": "Dec 15, 2026",
-      "comingSoon": false,
-      "price": "Free",
+      "price": "$4.19",
       "genres": [
         "Action",
         "Indie",
-        "Strategy"
+        "RPG"
       ],
       "modes": [
+        "Co-op",
         "PvP",
         "Multi-player"
       ]
