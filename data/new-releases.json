@@ -1,11 +1,112 @@
 {
-  "scannedAt": "2026-12-15T10:04:28.836Z",
+  "scannedAt": "2026-12-16T05:57:01.641Z",
   "source": "Steam featured New Releases list",
   "games": [
     {
-      "id": 5655740,
-      "name": "Lost Gifts",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5655740/21be781db32ff442007b2bfa92e6174ec481aea8/header.jpg?t=1797324210",
+      "id": 4754300,
+      "name": "SZKELETAL: Estrogen Dracul's Potato Hunger",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4754300/496af91e1720df4bc860f82cf5a866eaf3885e59/header.jpg?t=1797396545",
+      "release": "Dec 15, 2026",
+      "comingSoon": false,
+      "price": "$3.88",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "modes": [
+        "Co-op",
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 4873010,
+      "name": "Together in Pieces: Jigsaw Puzzles",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4873010/fbf0e7512c61ca5f78134d1a760d973d31c684e8/header.jpg?t=1797395182",
+      "release": "Dec 15, 2026",
+      "comingSoon": false,
+      "price": "$5.94",
+      "genres": [
+        "Casual",
+        "Indie"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5580470,
+      "name": "Touhou Chihaya Battle Festival",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5580470/f9e1b19733dd8765506ffeaed067d9ea5ca7b68c/header.jpg?t=1797398812",
+      "release": "Dec 15, 2026",
+      "comingSoon": false,
+      "price": "$6.99",
+      "genres": [
+        "Action",
+        "Indie",
+        "RPG"
+      ],
+      "modes": [
+        "Co-op",
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 4720160,
+      "name": "CHIP & THE RED STORM",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4720160/ef858e2fe8bc94760edbf8c056f6b394e5131189/header.jpg?t=1797376798",
+      "release": "Dec 15, 2026",
+      "comingSoon": false,
+      "price": "$4.99",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5546650,
+      "name": "Battles of Helaman",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5546650/e63f17d2fd2a11bdc60753d5566ed50ce8236c66/header.jpg?t=1797392577",
+      "release": "Dec 15, 2026",
+      "comingSoon": false,
+      "price": "Free",
+      "genres": [
+        "Indie",
+        "Strategy",
+        "Free To Play"
+      ],
+      "modes": [
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 4826100,
+      "name": "Bakery Simulator Online",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4826100/e64916d3df5f691f347ef4d60f930e96c9b08114/header.jpg?t=1797373204",
+      "release": "Dec 15, 2026",
+      "comingSoon": false,
+      "price": "$7.99",
+      "genres": [
+        "Casual",
+        "Simulation"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5317130,
+      "name": "Panic at the Pole",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5317130/2bf98a17d2f9f3f95a63e56c9c0b406917754026/header.jpg?t=1797364811",
       "release": "Dec 15, 2026",
       "comingSoon": false,
       "price": "$5.59",
@@ -20,80 +121,32 @@
       ]
     },
     {
-      "id": 4942830,
-      "name": "Golfever",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4942830/59caad6f24add8cd485dd0ef3b669c96a4d6db85/header.jpg?t=1797318154",
-      "release": "Dec 14, 2026",
+      "id": 4788370,
+      "name": "TypeSlingers",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4788370/f962ae5e2a9c72224210c79844f591e1130db214/header.jpg?t=1797364737",
+      "release": "Dec 15, 2026",
+      "comingSoon": false,
+      "price": "$2.69",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "modes": [
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 4465520,
+      "name": "Gloom Hunters",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4465520/0fec980eda8d11e97ffbbcf85958927bab3d1945/header.jpg?t=1797362858",
+      "release": "Dec 15, 2026",
       "comingSoon": false,
       "price": "Free",
       "genres": [
-        "Casual",
+        "Action",
         "Indie",
-        "Racing"
-      ],
-      "modes": [
-        "Co-op",
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5593450,
-      "name": "DAN DAN THE TIER LIST TOGETHER!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5593450/ebd22173e3b147cc13d9251b97a76920509b69f9/header.jpg?t=1797309554",
-      "release": "Dec 14, 2026",
-      "comingSoon": false,
-      "price": "$4.49",
-      "genres": [
-        "Casual",
-        "Indie"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5605970,
-      "name": "Hit Or Miss",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5605970/3edc9a8c30d19403001fb26b1fa27a593d460e1f/header.jpg?t=1797303844",
-      "release": "Dec 14, 2026",
-      "comingSoon": false,
-      "price": "$10.99",
-      "genres": [
-        "Casual",
-        "Indie"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5595690,
-      "name": "万仙",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5595690/fe83953ee927539b48754e364fdf3aa772c64de9/header.jpg?t=1797301859",
-      "release": "Dec 14, 2026",
-      "comingSoon": false,
-      "price": "Free",
-      "genres": [
-        "Casual",
-        "Free To Play"
-      ],
-      "modes": [
-        "MMO",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5093720,
-      "name": "BATTLE HAREM",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5093720/1f1541549920344988b353a47a38919c49d98ba6/header.jpg?t=1797309175",
-      "release": "Dec 14, 2026",
-      "comingSoon": false,
-      "price": "$7.99",
-      "genres": [
-        "Casual"
+        "Strategy"
       ],
       "modes": [
         "PvP",
