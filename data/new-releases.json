@@ -1,101 +1,85 @@
 {
-  "scannedAt": "2026-12-16T21:04:11.066Z",
+  "scannedAt": "2026-12-17T17:55:35.294Z",
   "source": "Steam featured New Releases list",
   "games": [
     {
-      "id": 5400270,
-      "name": "Inquisitio",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5400270/9f3118afbfa24c9a72858cbdc5b3ae77a3262ad7/header.jpg?t=1797450819",
-      "release": "Dec 16, 2026",
-      "comingSoon": false,
-      "price": "$7.99",
-      "genres": [
-        "Action",
-        "Adventure",
-        "RPG"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5590040,
-      "name": "Lily's Little Dart Game",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590040/6f77fc12dfcfd9076f29fc1b3341ea7fe6345bd8/header.jpg?t=1797449367",
-      "release": "Dec 16, 2026",
-      "comingSoon": false,
-      "price": "$3.99",
-      "genres": [
-        "Action",
-        "Casual",
-        "Indie"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5590000,
-      "name": "Lily's Little Golf Game",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590000/717a1fb987063af97a9e59868a3bc32e5cb6faf8/header.jpg?t=1797449358",
-      "release": "Dec 16, 2026",
-      "comingSoon": false,
-      "price": "$3.99",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Casual"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5589760,
-      "name": "Multi Miner Madness",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589760/b57b5bef4c5b53b0e314b9e34635242a01bea9b3/header.jpg?t=1797449350",
-      "release": "Dec 16, 2026",
-      "comingSoon": false,
-      "price": "$3.99",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Casual"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 4017420,
-      "name": "Space Inflation",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4017420/38bae9f1d2b59ede892338f9ddb3b4747e5a776c/header.jpg?t=1797449500",
-      "release": "Dec 16, 2026",
+      "id": 5044050,
+      "name": "ONSIGHT",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5044050/2637eb62166c201135ad114af4e72dec33f853c2/header.jpg?t=1797527035",
+      "release": "Dec 17, 2026",
       "comingSoon": false,
       "price": "$4.99",
       "genres": [
-        "Casual",
+        "Action"
+      ],
+      "modes": [
+        "Co-op",
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 2826540,
+      "name": "Invaders Tower Defense Online",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2826540/fec4a4616963c03234c684bdd00d52826194443c/header.jpg?t=1797526502",
+      "release": "Dec 17, 2026",
+      "comingSoon": false,
+      "price": "$2.99",
+      "genres": [
+        "Indie",
         "Strategy"
       ],
       "modes": [
+        "Co-op",
         "PvP",
         "Multi-player"
       ]
     },
     {
-      "id": 5648760,
-      "name": "Rival Squirrels",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5648760/d8e4dde5e10cd46487d32ad49ebaf2754f86bf9d/header.jpg?t=1797447089",
-      "release": "Dec 16, 2026",
+      "id": 3393780,
+      "name": "Paintball Madness",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3393780/f69207ec0c4432483e1c0ba18a7c08a5225da193/header.jpg?t=1797525566",
+      "release": "Dec 17, 2026",
       "comingSoon": false,
-      "price": "$3.59",
+      "price": "Free",
       "genres": [
         "Action",
         "Adventure",
+        "Massively Multiplayer"
+      ],
+      "modes": [
+        "Co-op",
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5527970,
+      "name": "POPINTOGETHER",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527970/9c4681696a921fc50d494632ad4359eca64c2fee/header.jpg?t=1797524350",
+      "release": "Dec 17, 2026",
+      "comingSoon": false,
+      "price": "$3.54",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Indie"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 3796060,
+      "name": "Area Zero",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3796060/3289ae92e060a57a2651d9f955096204f7a76161/header.jpg?t=1797528661",
+      "release": "Dec 17, 2026",
+      "comingSoon": false,
+      "price": "$4.99",
+      "genres": [
+        "Action",
+        "Casual",
         "Indie"
       ],
       "modes": [
@@ -104,102 +88,37 @@
       ]
     },
     {
-      "id": 5575920,
-      "name": "One More Pop",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575920/1d3e807e5d78f18203ef20fbae6810e53ac0aee9/header.jpg?t=1797445944",
-      "release": "Dec 16, 2026",
+      "id": 5430320,
+      "name": "Longbows & Potatoes",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5430320/5bed7f8ba3a93feab7b6842fc3872f939cdd3408/header.jpg?t=1797519608",
+      "release": "Dec 17, 2026",
       "comingSoon": false,
-      "price": "$4.49",
+      "price": "$2.69",
       "genres": [
+        "Action",
         "Casual",
         "Indie"
       ],
       "modes": [
         "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5609150,
-      "name": "Earth-ish",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5609150/d66e99bce31e1a04110d464d40b6b68953ae64fb/header.jpg?t=1797444137",
-      "release": "Dec 16, 2026",
-      "comingSoon": false,
-      "price": "$7.19",
-      "genres": [
-        "Casual",
-        "Simulation"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 4458000,
-      "name": "Pull It Together",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4458000/1ed7bfa27182b1e2dfbdb5fa4fa329b51d565df2/header.jpg?t=1797444018",
-      "release": "Dec 16, 2026",
-      "comingSoon": false,
-      "price": "$5.59",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Casual"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5169450,
-      "name": "Hexwell",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5169450/36e2198e5b8fb089f0463a3757ada515310b34df/header.jpg?t=1797452612",
-      "release": "Dec 16, 2026",
-      "comingSoon": false,
-      "price": "$6.29",
-      "genres": [
-        "Action",
-        "Casual"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5589520,
-      "name": "50 Trillion Grains Of Sand",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589520/1ccbf518d8d5b1df15b5103c9ddb54ea6f134756/header.jpg?t=1797443514",
-      "release": "Dec 16, 2026",
-      "comingSoon": false,
-      "price": "$5.94",
-      "genres": [
-        "Casual",
-        "Indie",
-        "Simulation"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 4134240,
-      "name": "NIGHTFALL SURGE",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4134240/62e12e60ccba3998c3ef08595c8d31b7fabdd2a7/header.jpg?t=1797438847",
-      "release": "Dec 16, 2026",
-      "comingSoon": false,
-      "price": "$4.19",
-      "genres": [
-        "Action",
-        "Indie",
-        "RPG"
-      ],
-      "modes": [
-        "Co-op",
         "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5614750,
+      "name": "Scary Trucker",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5614750/e49d9d6fb588dddbbe9b5a622b5e577b831a05ae/header.jpg?t=1797519590",
+      "release": "Dec 17, 2026",
+      "comingSoon": false,
+      "price": "$4.24",
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Simulation"
+      ],
+      "modes": [
+        "Co-op",
         "Multi-player"
       ]
     }
