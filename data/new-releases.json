@@ -1,97 +1,14 @@
 {
-  "scannedAt": "2026-12-19T17:05:36.573Z",
+  "scannedAt": "2026-12-20T17:20:25.229Z",
   "source": "Steam featured New Releases list",
   "games": [
     {
-      "id": 5658460,
-      "name": "Not Sunk Yet!",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658460/46b1dc12d9631d3cc15c42eb0fc9e4d048c8b46a/header.jpg?t=1797691443",
-      "release": "Dec 19, 2026",
+      "id": 5384040,
+      "name": "Clayboo",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5384040/5d6093266cacdbf7384434dca05c076e38e6f0bf/header.jpg?t=1797782471",
+      "release": "Dec 20, 2026",
       "comingSoon": false,
-      "price": "$8.49",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Indie"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5125370,
-      "name": "Doodle Academy",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5125370/6228f3a5c7169907bcaec502e687c0c051337d23/header.jpg?t=1797687059",
-      "release": "Dec 19, 2026",
-      "comingSoon": false,
-      "price": "$5.39",
-      "genres": [
-        "Casual",
-        "Strategy"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 3870940,
-      "name": "VOICES LIE",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3870940/3eb2ae2c30ee5326955b9496aa93a4eb36e1f27a/header.jpg?t=1797680440",
-      "release": "Dec 19, 2026",
-      "comingSoon": false,
-      "price": "Free",
-      "genres": [
-        "Casual",
-        "Indie",
-        "Strategy"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5260470,
-      "name": "Astral Core",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5260470/b8db897d96e1b886d1cebf90a2a14579c49cfff7/header.jpg?t=1797673978",
-      "release": "Dec 19, 2026",
-      "comingSoon": false,
-      "price": "$6.99",
-      "genres": [
-        "Indie",
-        "Simulation"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5636340,
-      "name": "Life Ruckus",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636340/ad2b4d333e032f12628f94c321a3692ae44ece75/header.jpg?t=1797673724",
-      "release": "Dec 19, 2026",
-      "comingSoon": false,
-      "price": "$3.59",
-      "genres": [
-        "Casual",
-        "Simulation",
-        "Strategy"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5671300,
-      "name": "Meme City Mayhem",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671300/c1d579430722891c9c0e4476545110a8450d4d3f/header.jpg?t=1797667581",
-      "release": "Dec 19, 2026",
-      "comingSoon": false,
-      "price": "$0.59",
+      "price": "$2.79",
       "genres": [
         "Action",
         "Adventure",
@@ -103,14 +20,46 @@
       ]
     },
     {
-      "id": 5561930,
-      "name": "General",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5561930/5541eeffe38f109afe7b171eef7a0e94d999075a/header.jpg?t=1797679392",
-      "release": "Dec 19, 2026",
+      "id": 5600410,
+      "name": "Counterspin",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5600410/3a40c0de5775fe57b7164f6c3688b28e5b223693/header.jpg?t=1797770372",
+      "release": "Dec 20, 2026",
+      "comingSoon": false,
+      "price": "$6.39",
+      "genres": [
+        "Indie",
+        "Sports"
+      ],
+      "modes": [
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5673600,
+      "name": "1,000,000 Zombies",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5673600/3f28503a791045cd92b281936d8f2cd3ed5f4976/header.jpg?t=1797772916",
+      "release": "Dec 20, 2026",
+      "comingSoon": false,
+      "price": "$5.94",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5676100,
+      "name": "Crownibble",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5676100/61bd2e13c7cd62e83cd528990d98edec5def10cd/header.jpg?t=1797758373",
+      "release": "Dec 20, 2026",
       "comingSoon": false,
       "price": "Free",
       "genres": [
-        "Indie",
         "Strategy",
         "Free To Play"
       ],
@@ -120,69 +69,31 @@
       ]
     },
     {
-      "id": 5658570,
-      "name": "Mandem Wars",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658570/24f613f2c89916075a2d93722933dc292b7e4f07/header.jpg?t=1797667330",
-      "release": "Dec 19, 2026",
+      "id": 5466790,
+      "name": "HappyBirthdayOnline",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5466790/f3c06d5f4490aea6800272ccfedebb8e4b75c90e/header.jpg?t=1797757144",
+      "release": "Dec 20, 2026",
       "comingSoon": false,
-      "price": "$4.99",
+      "price": "$0.89",
       "genres": [
-        "Action",
-        "Adventure",
+        "Casual",
         "Indie"
       ],
       "modes": [
         "Co-op",
-        "PvP",
         "Multi-player"
       ]
     },
     {
-      "id": 5641330,
-      "name": "Nobunaga Arena",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5641330/4dbadfef7d7a2cc339aba28eb6172aeb8adb95eb/header.jpg?t=1797666410",
-      "release": "Dec 18, 2026",
+      "id": 5071850,
+      "name": "Tavern Game Night",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5071850/16298b141f661d000586df06c003210c23f1aaa3/header.jpg?t=1797719720",
+      "release": "Dec 19, 2026",
       "comingSoon": false,
-      "price": "Free",
-      "genres": [
-        "Action",
-        "Indie",
-        "Strategy"
-      ],
-      "modes": [
-        "Co-op",
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5251550,
-      "name": "Dwarf Forge",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5251550/9a820198305416490cc72478d9105cca072ba6be/header.jpg?t=1797663554",
-      "release": "Dec 18, 2026",
-      "comingSoon": false,
-      "price": "$4.99",
-      "genres": [
-        "Action",
-        "Indie",
-        "RPG"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5657800,
-      "name": "FateTrigger",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5657800/b6cc600ab063805d3b19e5d4257bdd27d53ff78e/header.jpg?t=1797659199",
-      "release": "Dec 18, 2026",
-      "comingSoon": false,
-      "price": "$1.80",
+      "price": "$7.99",
       "genres": [
         "Casual",
-        "Indie",
-        "Strategy"
+        "Indie"
       ],
       "modes": [
         "PvP",
