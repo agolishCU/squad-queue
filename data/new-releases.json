@@ -1,133 +1,63 @@
 {
-  "scannedAt": "2026-12-22T19:19:51.929Z",
+  "scannedAt": "2026-12-23T18:59:31.688Z",
   "source": "Steam featured New Releases list",
   "games": [
     {
-      "id": 5606780,
-      "name": "Hippos Hate Lava: Moon Rescue",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5606780/747c1c4a73b859c4c6d7dec032bb268c61179923/header.jpg?t=1797965393",
-      "release": "Dec 22, 2026",
+      "id": 5174850,
+      "name": "Relocate Motorhomes Simulator",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5174850/82193b327a6201d1d0ab078ba754ddf609c00ad0/header.jpg?t=1798050567",
+      "release": "Dec 23, 2026",
       "comingSoon": false,
-      "price": "$5.99",
+      "price": "$19.99",
       "genres": [
-        "Action",
-        "Casual",
-        "Indie"
-      ],
-      "modes": [
-        "Co-op",
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5670970,
-      "name": "Santa Ate My Friends: Christmas Together",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5670970/d8d7fc0203d59b1ae0070b12bbfc25c09609430d/header.jpg?t=1797962514",
-      "release": "Dec 22, 2026",
-      "comingSoon": false,
-      "price": "$3.49",
-      "genres": [
-        "Action",
-        "Indie"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5480770,
-      "name": "Eldvyrn - Fog of War",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5480770/223e2b3ceca4c246ea3c87f52315eb4a6f379a6a/header.jpg?t=1797961985",
-      "release": "Dec 22, 2026",
-      "comingSoon": false,
-      "price": "$4.99",
-      "genres": [
-        "Action",
         "Adventure",
-        "Indie"
-      ],
-      "modes": [
-        "Co-op",
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 720830,
-      "name": "Subtransit Drive",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/720830/206aae57a5e11fe2bfc4bfbbc7d8f3d3a74d1b8e/header.jpg?t=1797959346",
-      "release": "Dec 22, 2026",
-      "comingSoon": false,
-      "price": "$26.99",
-      "genres": [
-        "Indie",
-        "Simulation"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 2179180,
-      "name": "Hex Party",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2179180/311d5aa6569be89c205a256b28671175b7c097f4/header.jpg?t=1797956529",
-      "release": "Dec 22, 2026",
-      "comingSoon": false,
-      "price": "$10.00",
-      "genres": [
-        "Action",
         "Casual",
         "Indie"
       ],
       "modes": [
-        "PvP",
+        "Co-op",
         "Multi-player"
       ]
     },
     {
-      "id": 5121970,
-      "name": "RULE",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5121970/8ada87896c244c40c36bb38bcef0abd0a725195c/header.jpg?t=1797953282",
-      "release": "Dec 22, 2026",
+      "id": 5420820,
+      "name": "Manga Shop: Tidy Up!",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5420820/fd049845d1c9abda9a87cc1d47eeb953b5e2a99a/header.jpg?t=1798049235",
+      "release": "Dec 23, 2026",
       "comingSoon": false,
-      "price": "$1.99",
+      "price": "$4.49",
       "genres": [
-        "Strategy"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5484370,
-      "name": "Catnip Wars 2: Empires",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484370/4471c450f62981224b1907b034ffd009f70705aa/header.jpg?t=1797953240",
-      "release": "Dec 22, 2026",
-      "comingSoon": false,
-      "price": "$11.99",
-      "genres": [
+        "Casual",
         "Indie",
-        "Massively Multiplayer",
         "Simulation"
       ],
       "modes": [
         "Co-op",
-        "PvP",
-        "MMO",
         "Multi-player"
       ]
     },
     {
-      "id": 5135690,
-      "name": "Meeting the World:AIRA ",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5135690/82afb10ed41ca95d54996914aee29d7f9eaaecae/header.jpg?t=1797951869",
-      "release": "Dec 22, 2026",
+      "id": 5300330,
+      "name": "Drift Riot",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5300330/600907ec440a6329d5d55b28aa6fec18118922b5/header.jpg?t=1798048759",
+      "release": "Dec 23, 2026",
       "comingSoon": false,
-      "price": "$8.09",
+      "price": "$10.04",
+      "genres": [
+        "Racing"
+      ],
+      "modes": [
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5625250,
+      "name": "SingTogether",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5625250/d5d9bbd1335b0f4d54e3e75d0307b4b731920b3b/header_alt_assets_1.jpg?t=1798047260",
+      "release": "Dec 23, 2026",
+      "comingSoon": false,
+      "price": "$5.00",
       "genres": [
         "Casual"
       ],
@@ -137,16 +67,16 @@
       ]
     },
     {
-      "id": 5679980,
-      "name": "Midnight Garage",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5679980/5805c465c1ada630613d43236a683058ecc9069d/header.jpg?t=1797950230",
-      "release": "Dec 22, 2026",
+      "id": 5403550,
+      "name": "Runemoor",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5403550/0515680c329d130ccfad5a06b638ff1af5d1eec6/header.jpg?t=1798045418",
+      "release": "Dec 23, 2026",
       "comingSoon": false,
-      "price": "$3.19",
+      "price": "Free",
       "genres": [
-        "Casual",
+        "Action",
         "Indie",
-        "Racing"
+        "Massively Multiplayer"
       ],
       "modes": [
         "PvP",
@@ -154,19 +84,71 @@
       ]
     },
     {
-      "id": 5183520,
-      "name": "Wish Impossible",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5183520/61ce9a0ca23878cdf00e22411fd833d55a88fe06/header.jpg?t=1797947194",
-      "release": "Dec 22, 2026",
+      "id": 5656570,
+      "name": "T-Shot",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5656570/b8353c2992ab8b5325967208e916b25c6a37dd1f/header.jpg?t=1798039636",
+      "release": "Dec 23, 2026",
       "comingSoon": false,
-      "price": "$6.99",
+      "price": "Free",
       "genres": [
         "Action",
-        "Adventure",
+        "Casual",
         "Indie"
       ],
       "modes": [
         "Co-op",
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 1828470,
+      "name": "Lost In Socks",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1828470/bf441395843ff09cf7e005f2cfeea43b3e3415d7/header.jpg?t=1798037860",
+      "release": "Dec 23, 2026",
+      "comingSoon": false,
+      "price": "$5.94",
+      "genres": [
+        "Casual",
+        "Simulation"
+      ],
+      "modes": [
+        "Co-op",
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 4969020,
+      "name": "raythm",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4969020/af3a6b523de15296926c56c09b34f65193400dd7/header.jpg?t=1798037449",
+      "release": "Dec 23, 2026",
+      "comingSoon": false,
+      "price": "Free",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Free To Play"
+      ],
+      "modes": [
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 4289520,
+      "name": "Spherelimina",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4289520/dcc651a38f7a7da555bcf1ca334c794a5d924b5e/header.jpg?t=1798037242",
+      "release": "Dec 23, 2026",
+      "comingSoon": false,
+      "price": "$7.14",
+      "genres": [
+        "Casual",
+        "Indie"
+      ],
+      "modes": [
+        "Co-op",
+        "PvP",
         "Multi-player"
       ]
     }
