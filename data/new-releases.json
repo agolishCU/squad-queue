@@ -1,35 +1,35 @@
 {
-  "scannedAt": "2026-12-24T18:44:27.748Z",
+  "scannedAt": "2026-12-25T18:43:23.266Z",
   "source": "Steam featured New Releases list",
   "games": [
     {
-      "id": 5685340,
-      "name": "CVLS: Cosmic Vessel Launch Simulator",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5685340/726eeb432d32c2fd0e69e06f89bcccb74910c575/header.jpg?t=1798131479",
-      "release": "Dec 24, 2026",
+      "id": 5258530,
+      "name": "Billiards‌ soul",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5258530/c4fa6a16f822f9af36210d20c4ecdf34eb82e20f/header.jpg?t=1798218660",
+      "release": "Dec 25, 2026",
       "comingSoon": false,
-      "price": "$16.99",
+      "price": "Free",
       "genres": [
+        "Casual",
         "Indie",
-        "Simulation",
-        "Strategy"
+        "Simulation"
       ],
       "modes": [
-        "Co-op",
+        "PvP",
         "Multi-player"
       ]
     },
     {
-      "id": 5194380,
-      "name": "FLATBED",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5194380/0d1183eace3ca01b002973f88cde4de7299c05d1/header.jpg?t=1798131386",
-      "release": "Dec 24, 2026",
+      "id": 1408080,
+      "name": "Minigame Madness",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1408080/dfe6723ae20a5a9a60fb48b92b269e4634e131d7/header_alt_assets_2.jpg?t=1798212129",
+      "release": "Dec 25, 2026",
       "comingSoon": false,
-      "price": "Free",
+      "price": "$5.99",
       "genres": [
-        "Indie",
-        "Massively Multiplayer",
-        "RPG"
+        "Action",
+        "Casual",
+        "Indie"
       ],
       "modes": [
         "Co-op",
@@ -39,49 +39,47 @@
       ]
     },
     {
-      "id": 5795450,
-      "name": "Adaptors",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5795450/6997d434b971dc7717b5458108cc1f612cc0b290/header.jpg?t=1798122972",
-      "release": "Dec 24, 2026",
+      "id": 5774740,
+      "name": "DiceTop: Virtual Tabletop Dice Roller",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5774740/d3bb17514d2cebc16642390c432a91d83d7e9862/header.jpg?t=1798210959",
+      "release": "Dec 25, 2026",
       "comingSoon": false,
-      "price": "$9.99",
-      "genres": [
-        "Action",
-        "Indie"
-      ],
-      "modes": [
-        "Co-op",
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5672650,
-      "name": "Summit's Wrong",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5672650/97899ce4c9d5200c12d0c11be6bbb9c00a12374e/header.jpg?t=1798123298",
-      "release": "Dec 24, 2026",
-      "comingSoon": false,
-      "price": "$5.19",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Indie"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5137000,
-      "name": "Tidy & Bright: Together at the Christmas Market",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5137000/e552aa1cc6b5a08507eb5336e9febdff56a71282/header.jpg?t=1798118856",
-      "release": "Dec 24, 2026",
-      "comingSoon": false,
-      "price": "$4.24",
+      "price": "Free",
       "genres": [
         "Casual",
         "Indie",
+        "RPG"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 2955110,
+      "name": "Power Water Rangers",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2955110/eed9b3d86daebcd3edaf8764bd7a165fda98fb39/header.jpg?t=1798198707",
+      "release": "Dec 25, 2026",
+      "comingSoon": false,
+      "price": "Free",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 1361330,
+      "name": "Симулятор Бухания Online",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361330/881ac8af9639560fd91f77ff4bd8ec9423a93f4d/header.jpg?t=1798196651",
+      "release": "Dec 25, 2026",
+      "comingSoon": false,
+      "price": "$0.60",
+      "genres": [
         "Simulation"
       ],
       "modes": [
@@ -90,14 +88,15 @@
       ]
     },
     {
-      "id": 4942420,
-      "name": "RAIDEN FIGHTERS REMIX",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4942420/757937e0dbeb0d292d39581761edab8238085835/header.jpg?t=1798116803",
-      "release": "Dec 24, 2026",
+      "id": 5788790,
+      "name": "Dig Me Out",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5788790/342d7e471fc91709158d727fb3aaf2502799b6c6/header.jpg?t=1798194989",
+      "release": "Dec 25, 2026",
       "comingSoon": false,
-      "price": "$10.39",
+      "price": "$4.49",
       "genres": [
-        "Action"
+        "Casual",
+        "Simulation"
       ],
       "modes": [
         "Co-op",
@@ -105,32 +104,36 @@
       ]
     },
     {
-      "id": 4942440,
-      "name": "RAIDEN FIGHTERS JET REMIX",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4942440/9826f73e59cef7165475ad712cb900005859a441/header.jpg?t=1798116726",
-      "release": "Dec 24, 2026",
+      "id": 5779910,
+      "name": "Larp It",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5779910/c4c3a2010db401cebec9a3896c35bf94ef61b0d1/header.jpg?t=1798194932",
+      "release": "Dec 25, 2026",
       "comingSoon": false,
-      "price": "$10.39",
+      "price": "$4.89",
       "genres": [
-        "Action"
+        "Casual",
+        "Indie"
       ],
       "modes": [
-        "Co-op",
+        "PvP",
         "Multi-player"
       ]
     },
     {
-      "id": 4942400,
-      "name": "RAIDEN FIGHTERS REMIX COLLECTION",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4942400/75eb68ba8a3148f641596eea707178ceda1e0786/header.jpg?t=1798116603",
-      "release": "Dec 24, 2026",
+      "id": 5590960,
+      "name": "Biathlon Manager 2027",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5590960/d501c1a1626de853d0d976ef64276f3e83ca5ff8/header.jpg?t=1798194627",
+      "release": "Dec 25, 2026",
       "comingSoon": false,
-      "price": "$27.99",
+      "price": "$11.99",
       "genres": [
-        "Action"
+        "Simulation",
+        "Sports",
+        "Strategy"
       ],
       "modes": [
         "Co-op",
+        "PvP",
         "Multi-player"
       ]
     }
