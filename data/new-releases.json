@@ -1,65 +1,62 @@
 {
-  "scannedAt": "2026-12-29T19:58:14.534Z",
+  "scannedAt": "2026-12-30T23:42:31.759Z",
   "source": "Steam featured New Releases list",
   "games": [
     {
-      "id": 5664440,
-      "name": "Ducky Clicker",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5664440/af829c1301f104e9b27ede2798c7f4ba5c82932b/header.jpg?t=1798571701",
-      "release": "Dec 29, 2026",
-      "comingSoon": false,
-      "price": "$4.99",
-      "genres": [
-        "Casual",
-        "Indie",
-        "Simulation"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5808100,
-      "name": "Simple Life (Dad Edition)",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5808100/72393d486fb7111439bfbed67c2a6063f1133822/header.jpg?t=1798567696",
-      "release": "Dec 29, 2026",
-      "comingSoon": false,
-      "price": "$2.99",
-      "genres": [
-        "Casual",
-        "Indie",
-        "Simulation"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 4945210,
-      "name": "Super Mush Bros",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4945210/2d8d3ee603c1feef3071a53485187dda015a7dd5/header.jpg?t=1798567635",
-      "release": "Dec 29, 2026",
-      "comingSoon": false,
+      "id": 5827480,
+      "name": "Putt Party",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5827480/a92c897c54562a98597e485beb30fd6b0c667978/header.jpg?t=1798671675",
+      "release": "Coming soon",
+      "comingSoon": true,
       "price": "Free",
       "genres": [
-        "Adventure",
+        "Casual",
+        "Indie",
         "Free To Play"
       ],
       "modes": [
         "Co-op",
-        "PvP",
         "Multi-player"
       ]
     },
     {
-      "id": 4955600,
-      "name": "Capy of Gods",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4955600/0ee71e1597d3efd4ba4ec71b4d7318c6fc3b69b7/header_alt_assets_0.jpg?t=1798566737",
-      "release": "Dec 29, 2026",
+      "id": 4465100,
+      "name": "Totally Screwed Road Crew",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4465100/e86586a4b0d638e22b056fd62acb7201925f1477/header.jpg?t=1798659018",
+      "release": "Dec 30, 2026",
       "comingSoon": false,
-      "price": "$3.19",
+      "price": "$5.35",
+      "genres": [
+        "Action",
+        "Simulation"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5631780,
+      "name": "Remaindr",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5631780/a8d422c66b46500f7c454f45bfa8d2c459965291/header.jpg?t=1798655206",
+      "release": "Dec 30, 2026",
+      "comingSoon": false,
+      "price": "$5.94",
+      "genres": [
+        "Indie"
+      ],
+      "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 2404240,
+      "name": "Lost Soul",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2404240/266a3be3ee85dcbb9230e550585305ccebee8f67/header.jpg?t=1798646730",
+      "release": "Dec 30, 2026",
+      "comingSoon": false,
+      "price": "$5.09",
       "genres": [
         "Action",
         "Adventure",
@@ -71,48 +68,32 @@
       ]
     },
     {
-      "id": 5652300,
-      "name": "DominoVIP",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5652300/ab05c038a76536641d1ea092c5646fb9c81f41c9/header.jpg?t=1798565391",
-      "release": "Dec 29, 2026",
+      "id": 5824390,
+      "name": "Before Tuonela",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5824390/75fa28bb7a59610c5996c29f446f4c8c171385e9/header.jpg?t=1798646490",
+      "release": "Dec 30, 2026",
       "comingSoon": false,
-      "price": "$5.99",
+      "price": "Free",
       "genres": [
-        "Casual",
         "Indie",
-        "Strategy"
+        "Massively Multiplayer",
+        "Free To Play"
       ],
       "modes": [
         "PvP",
+        "MMO",
         "Multi-player"
       ]
     },
     {
-      "id": 5192810,
-      "name": "Swervle",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5192810/586c3657aea37e0527523e9842344258c6760422/header.jpg?t=1798557713",
-      "release": "Dec 29, 2026",
+      "id": 5762760,
+      "name": "Flake It Till You Make It",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5762760/21898549933abf6c015ccb2b898328e82c7f75f8/header.jpg?t=1798650826",
+      "release": "Dec 30, 2026",
       "comingSoon": false,
-      "price": "$5.09",
+      "price": "$4.79",
       "genres": [
-        "Racing"
-      ],
-      "modes": [
-        "PvP",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 4957170,
-      "name": "Sea Drifter",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4957170/48132e0457be565292419a8923bda34c8dce951e/header.jpg?t=1798552681",
-      "release": "Dec 29, 2026",
-      "comingSoon": false,
-      "price": "$0.59",
-      "genres": [
-        "Adventure",
-        "Casual",
-        "Indie"
+        "Casual"
       ],
       "modes": [
         "Co-op",
