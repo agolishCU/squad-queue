@@ -1,11 +1,11 @@
 {
-  "scannedAt": "2026-12-30T23:42:31.759Z",
+  "scannedAt": "2026-12-31T19:50:58.111Z",
   "source": "Steam featured New Releases list",
   "games": [
     {
-      "id": 5827480,
-      "name": "Putt Party",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5827480/a92c897c54562a98597e485beb30fd6b0c667978/header.jpg?t=1798671675",
+      "id": 5111470,
+      "name": "Dubbed",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5111470/4c8f24b300511de6dae97052d2db503465d83789/header.jpg?t=1798744134",
       "release": "Coming soon",
       "comingSoon": true,
       "price": "Free",
@@ -20,83 +20,70 @@
       ]
     },
     {
-      "id": 4465100,
-      "name": "Totally Screwed Road Crew",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4465100/e86586a4b0d638e22b056fd62acb7201925f1477/header.jpg?t=1798659018",
-      "release": "Dec 30, 2026",
-      "comingSoon": false,
-      "price": "$5.35",
-      "genres": [
-        "Action",
-        "Simulation"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5631780,
-      "name": "Remaindr",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5631780/a8d422c66b46500f7c454f45bfa8d2c459965291/header.jpg?t=1798655206",
-      "release": "Dec 30, 2026",
-      "comingSoon": false,
-      "price": "$5.94",
-      "genres": [
-        "Indie"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 2404240,
-      "name": "Lost Soul",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2404240/266a3be3ee85dcbb9230e550585305ccebee8f67/header.jpg?t=1798646730",
-      "release": "Dec 30, 2026",
-      "comingSoon": false,
-      "price": "$5.09",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Casual"
-      ],
-      "modes": [
-        "Co-op",
-        "Multi-player"
-      ]
-    },
-    {
-      "id": 5824390,
-      "name": "Before Tuonela",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5824390/75fa28bb7a59610c5996c29f446f4c8c171385e9/header.jpg?t=1798646490",
-      "release": "Dec 30, 2026",
+      "id": 5843300,
+      "name": "Spellbuddies",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5843300/80b4e36f449646d65ce3baeac497d255a6d38d49/header.jpg?t=1798729853",
+      "release": "Dec 31, 2026",
       "comingSoon": false,
       "price": "Free",
       "genres": [
-        "Indie",
-        "Massively Multiplayer",
         "Free To Play"
       ],
       "modes": [
+        "Co-op",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 4447250,
+      "name": "Dark Bros",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4447250/02827b89c77315ff8a44f8f28e2d1b55f61e16ef/header.jpg?t=1798728276",
+      "release": "Dec 31, 2026",
+      "comingSoon": false,
+      "price": "Free",
+      "genres": [
+        "Action",
+        "Casual",
+        "Indie"
+      ],
+      "modes": [
+        "PvP",
+        "Multi-player"
+      ]
+    },
+    {
+      "id": 5798270,
+      "name": "Ashenreign",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5798270/285dd60fb595b220ac912e12e7c14b264c11af03/header.jpg?t=1798724919",
+      "release": "Dec 31, 2026",
+      "comingSoon": false,
+      "price": "Free",
+      "genres": [
+        "Casual",
+        "Indie",
+        "Massively Multiplayer"
+      ],
+      "modes": [
+        "Co-op",
         "PvP",
         "MMO",
         "Multi-player"
       ]
     },
     {
-      "id": 5762760,
-      "name": "Flake It Till You Make It",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5762760/21898549933abf6c015ccb2b898328e82c7f75f8/header.jpg?t=1798650826",
-      "release": "Dec 30, 2026",
+      "id": 5636170,
+      "name": "Palet",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5636170/952cca765d07b626608431eaec886e68c48a9322/header.jpg?t=1798717699",
+      "release": "Dec 31, 2026",
       "comingSoon": false,
-      "price": "$4.79",
+      "price": "$2.99",
       "genres": [
-        "Casual"
+        "Action",
+        "Indie"
       ],
       "modes": [
         "Co-op",
+        "PvP",
         "Multi-player"
       ]
     }
